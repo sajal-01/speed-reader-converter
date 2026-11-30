@@ -10,12 +10,10 @@
 PAB bolds the **leading letters of every word** so your eyes can anchor on the start of each word while your brain fills in the rest. The notebook reads your document page by page, applies the algorithm, and rebuilds a **single combined PDF** in which the original text is replaced by the bolded version.
 
 ---
-###  Left: original page. Right: after PAB conversion.
-
 <table>
   <tr>
-    <th align="center"><img src="https://img.shields.io/badge/INPUT-input--p1.png-red?style=for-the-badge" alt="input-p1.png"></th>
-    <th align="center"><img src="https://img.shields.io/badge/OUTPUT-output--p1.png-brightgreen?style=for-the-badge" alt="output-p1.png"></th>
+    <th align="center"><img src="https://img.shields.io/badge/INPUT-Original Page.png-red?style=for-the-badge" alt="input-p1.png"></th>
+    <th align="center"><img src="https://img.shields.io/badge/OUTPUT-Converted Page.png-brightgreen?style=for-the-badge" alt="output-p1.png"></th>
   </tr>
   <tr>
     <td width="50%"><img src="input-p1.png" alt="Original page 1 (input)"></td>
@@ -27,8 +25,8 @@ PAB bolds the **leading letters of every word** so your eyes can anchor on the s
 
 <table>
   <tr>
-    <th align="center"><img src="https://img.shields.io/badge/INPUT-input--p2.png-red?style=for-the-badge" alt="input-p2.png"></th>
-    <th align="center"><img src="https://img.shields.io/badge/OUTPUT-output--p2.png-brightgreen?style=for-the-badge" alt="output-p2.png"></th>
+     <th align="center"><img src="https://img.shields.io/badge/INPUT-Original Page.png-red?style=for-the-badge" alt="input-p2.png"></th>
+    <th align="center"><img src="https://img.shields.io/badge/OUTPUT-Converted Page.png-brightgreen?style=for-the-badge" alt="output-p2.png"></th>
   </tr>
   <tr>
     <td width="50%"><img src="input-p2.png" alt="Original page 2 (input)"></td>
