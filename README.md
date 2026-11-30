@@ -118,13 +118,10 @@ Ideas that would be especially useful:
 - Configurable bold ratios and styles
 - A command-line version outside Colab
 
-Bug reports and suggestions are welcome through the Issues tab.
-
 ---
 
 If you use PAB in a study or project, please cite the repository:
 
 ```text
-Prefix-Anchor Bolding Algorithm by 
+Prefix-Anchor Bolding Algorithm 
 ```
-(sajal-01)[https://github.com/sajal-01]
