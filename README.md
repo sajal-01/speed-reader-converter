@@ -1,4 +1,4 @@
-# PAB – Prefix-Anchor Bolding
+# Prefix Anchor Bolding Algorithm
 
 **Convert any text, PDF, or image into a "bold-prefix" reading format, in one Colab notebook.**
 
