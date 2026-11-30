@@ -53,14 +53,6 @@ PAB (Prefix-Anchor Bolding) decides, for every word, how many letters from the *
 
 ## Collab Notebook [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sajal-01/PAB-prefix-anchor-bolding-algorithm/blob/main/PAB_Bold_Reader_Colab.ipynb)
 
-| **1. Install** | Installs PyMuPDF, Tesseract OCR, pytesseract, Pillow, ReportLab, and wordfreq. |
-| **2. Algorithm** | Defines the PAB functions (`bold_length`, `pab_html`, `pab_markdown`). |
-| **3. Extraction** | Text PDFs: native text blocks. Scanned PDFs and images: OCR blocks. |
-| **4. Rendering** | Original text is covered and the bolded version is drawn in the same position; plain text is typeset with ReportLab. |
-| **5. Run** | Processes every upload and merges all pages into one PDF. |
-| **6. Preview and download** | Shows the first page and downloads the PDF and Markdown files. |
-
-
 ### Pseudocode
 
 ```text
