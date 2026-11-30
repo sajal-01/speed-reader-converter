@@ -11,20 +11,6 @@ PAB bolds the **leading letters of every word** so your eyes can anchor on the s
 
 ---
 
-## Table of contents
-
-- [Example: before and after](#example-before-and-after)
-- [Features](#features)
-- [Quick start](#quick-start)
-- [The PAB algorithm](#the-pab-algorithm)
-- [How the notebook works](#how-the-notebook-works)
-- [Supported inputs and outputs](#supported-inputs-and-outputs)
-- [Limitations](#limitations)
-- [Contributing](#contributing)
-- [License](#license)
-
----
-
 ## Example: before and after
 
 Left: the original page. Right: the same page after PAB conversion.
@@ -61,6 +47,20 @@ Left: the original page. Right: the same page after PAB conversion.
 |---|---|
 | **Input** | A new hack can help people read books almost twice as fast. |
 | **Output** | **A** **ne**w **ha**ck **ca**n **he**lp **peo**ple **re**ad **bo**oks **alm**ost **tw**ice **a**s **fa**st. |
+
+---
+
+## Table of contents
+
+- [Example: before and after](#example-before-and-after)
+- [Features](#features)
+- [Quick start](#quick-start)
+- [The PAB algorithm](#the-pab-algorithm)
+- [How the notebook works](#how-the-notebook-works)
+- [Supported inputs and outputs](#supported-inputs-and-outputs)
+- [Limitations](#limitations)
+- [Contributing](#contributing)
+- [License](#license)
 
 ---
 
