@@ -10,12 +10,7 @@
 PAB bolds the **leading letters of every word** so your eyes can anchor on the start of each word while your brain fills in the rest. The notebook reads your document page by page, applies the algorithm, and rebuilds a **single combined PDF** in which the original text is replaced by the bolded version.
 
 ---
-
-## Example: before and after
-
-Left: the original page. Right: the same page after PAB conversion.
-
-### Page 1
+###  Left: original page. Right: after PAB conversion.
 
 <table>
   <tr>
@@ -28,7 +23,7 @@ Left: the original page. Right: the same page after PAB conversion.
   </tr>
 </table>
 
-### Page 2
+###  Left: original page. Right: after PAB conversion.
 
 <table>
   <tr>
@@ -41,18 +36,10 @@ Left: the original page. Right: the same page after PAB conversion.
   </tr>
 </table>
 
-### Text-only example
-
-| | Text |
-|---|---|
-| **Input** | A new hack can help people read books almost twice as fast. |
-| **Output** | **A** **ne**w **ha**ck **ca**n **he**lp **peo**ple **re**ad **bo**oks **alm**ost **tw**ice **a**s **fa**st. |
-
 ---
 
 ## Table of contents
 
-- [Example: before and after](#example-before-and-after)
 - [Features](#features)
 - [Quick start](#quick-start)
 - [The PAB algorithm](#the-pab-algorithm)
